@@ -1,0 +1,25 @@
+{
+  "name": "peerjs-server",
+  "version": "1.0.0",
+  "description": "Small PeerJS signalling server using express and peer",
+  "keywords": [
+    "peerjs",
+    "webrtc",
+    "signalling",
+    "server"
+  ],
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "morgan": "^1.10.1",
+    "peer": "^1.0.2"
+  }
+}
